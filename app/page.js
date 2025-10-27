@@ -44,7 +44,7 @@ export default function Home() {
           </h1>
 
           <p className="text-lg sm:text-xl md:text-2xl text-gray-400 max-w-2xl mb-12">
-            Let's be real, you're not going to "crush it." But you could... you know... *gently tap* it. This app helps you do that. Maybe.
+            Let's be real, you're not going to "crush it". But you could... you know... gently tap it. This app helps you do that. Maybe.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-5">
